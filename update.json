@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "1.17",
+  "versionCode": 19,
+  "versionName": "1.18",
   "url": "https://github.com/glazunov75/napominaniya/raw/main/napominaniya-latest.apk",
   "notes": "Календарь: в ячейках дней теперь видны короткие заголовки напоминаний (до двух + «+N»), а при выборе дня — список под календарём. Время: печать вводится прямо в больших цифрах над циферблатом — тапните часы или минуты, клавиатура заменит цифры; печать и стрелки циферблата синхронизированы.",
-  "apkSize": 11647426,
+  "apkSize": 11560192,
   "apkName": "napominaniya-latest.apk"
 }
